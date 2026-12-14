@@ -44,7 +44,10 @@ assert 'free, full-access 3-day trial' in product.lower() and '72 hours' in prod
 store_url = 'https://play.google.com/store/apps/details?id=com.biznii.bizniiforodoo'
 for name in ('index.html', 'odoo-mobile.html', 'odoo-mobile-support.html'):
     store_links = [link for link in Page(ROOT / name).links if urlsplit(link).hostname == 'play.google.com']
-    assert store_links and all(link == store_url for link in store_links), name
+    expected = {store_url}
+    if name == 'index.html':
+        expected.add('https://play.google.com/store/apps/details?id=com.biznii.afterhours')
+    assert set(store_links) == expected, name
 for name in ('odoo-mobile.html', 'odoo-mobile-support.html', 'odoo-mobile-privacy.html'):
     copy = (ROOT / name).read_text(encoding='utf-8').lower()
     assert all(term not in copy for term in ('coming soon', 'before launch', 'at launch', 'join our early access', 'production rollout', 'register for early access')), name
@@ -60,6 +63,16 @@ assert len([i for i in Page(ROOT / PAGES[-1]).ids if i not in ('main','menu-togg
 assert 'mandatory consumer rights' in terms and 'data-protection obligations' in terms
 assert 'data loss is not categorically excluded' not in terms
 assert 'Google Play billing and promo redemption' in (ROOT / PAGES[2]).read_text(encoding='utf-8')
+import xml.etree.ElementTree as ET
+import re
+locations = [node.text for node in ET.parse(ROOT / 'sitemap.xml').iterfind('.//{*}loc')]
+assert len(locations) == len(set(locations))
+for url in locations:
+    assert url.startswith('https://biznii.com/')
+    path = ROOT / urlsplit(url).path.lstrip('/')
+    page = (path / 'index.html' if path.is_dir() else path).read_text(encoding='utf-8')
+    assert re.findall(r'<link rel="canonical" href="([^"]+)"', page) == [url], url
+    assert 'noindex' not in page and 'http-equiv="refresh"' not in page, url
 if errors:
     raise SystemExit('\n'.join(errors))
 print(f'PASS: {len(PAGES)} public pages, {checked} local asset/route/fragment references, release and legal checks.')

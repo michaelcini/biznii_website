@@ -38,3 +38,19 @@ em,.text-link:hover,.nav nav>a:not(.button):hover,.footer a:hover{color:var(--or
 .call-story-grid .zoom{display:block;margin:24px auto 0;max-width:280px}
 .call-story-grid img{display:block;width:100%;height:auto;border-radius:24px;border:1px solid #c5c9be;box-shadow:0 16px 32px #24382b14}
 @media(max-width:700px){.call-story-grid{grid-template-columns:1fr}.call-story-grid article{display:grid;grid-template-columns:1fr;max-width:420px;margin:auto}.call-story-grid .zoom{max-width:260px}.header .nav{gap:12px}}
+
+/* Installation walkthrough */
+.unit-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,36px);margin-top:42px}
+.unit-steps article{display:flex;flex-direction:column;min-width:0}
+.unit-steps .zoom{display:flex;position:relative;aspect-ratio:9/10;align-items:flex-start;justify-content:center;overflow:hidden;background:#e3ebd8;border-radius:26px;padding:32px 0 0;cursor:zoom-in}
+.unit-steps article:nth-child(2) .zoom{background:#ffdfcd}
+.unit-steps article:nth-child(3) .zoom{background:#dce9e7}
+.unit-steps .zoom img{width:66%;height:auto;display:block;border:5px solid var(--ink);border-radius:24px;box-shadow:0 12px 28px #18262029;margin-bottom:-13%}
+.unit-steps .zoom span{position:absolute;bottom:14px;right:14px;background:var(--ink);color:white;border-radius:24px;padding:6px 13px;font-size:13px;font-weight:600}
+.unit-steps article>div{padding:22px 4px 0;display:flex;flex-direction:column;flex:1}.unit-steps article>div>a{margin-top:auto;align-self:start}
+.unit-steps h3{margin:0 0 10px;font-size:clamp(22px,2.1vw,30px);letter-spacing:-.04em;line-height:1.13}
+.unit-steps p:not(.eyebrow),.unit-note{color:#48564f;line-height:1.55;margin:0 0 14px}
+.unit-steps div a,.unit-note a,#operations a[href="#installations"]{font-weight:650;text-decoration:underline;text-underline-offset:4px}
+.unit-steps div a,.unit-note a{color:var(--orange-text)}
+.unit-note{font-size:.92rem;margin-top:32px;border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:760px){.unit-steps{grid-template-columns:1fr;gap:40px}.unit-steps .zoom{max-height:430px}.unit-steps .zoom img{width:min(65%,255px);margin-bottom:-40px}.unit-steps article>div{padding-top:18px}}

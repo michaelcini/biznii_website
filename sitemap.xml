@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://biznii.com/</loc></url>
-  <url><loc>https://biznii.com/odoo-mobile.html</loc><lastmod>2026-11-07</lastmod></url>
-  <url><loc>https://biznii.com/afterhours.html</loc></url>
-  <url><loc>https://biznii.com/odoo-mobile-support.html</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://biznii.com/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://biznii.com/odoo-mobile.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://biznii.com/odoo-mobile-support.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://biznii.com/odoo-mobile-privacy.html</loc></url>
+  <url><loc>https://biznii.com/odoo/terms/</loc></url>
+  <url><loc>https://biznii.com/privacy.html</loc></url>
+  <url><loc>https://biznii.com/afterhours.html</loc></url>
+  <url><loc>https://biznii.com/afterhours-privacy.html</loc></url>
+  <url><loc>https://biznii.com/afterhours/terms/</loc></url>
 </urlset>

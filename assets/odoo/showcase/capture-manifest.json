@@ -525,5 +525,173 @@
     "productionSourceCommit": "da8759695b960e9f090aca1d8c5405c68f6ab29e",
     "theme": "Light",
     "sha256": "ea659866dee7a7f43dcc4ca8b56461647f5f468d20ddc9a2bb433ae01c9fa1a4"
+  },
+  {
+    "asset": "android-linked-receipt.png",
+    "original": "website-linked-receipt.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "source": "Android emulator, sample data, December 2026",
+    "crop": "none",
+    "resize": "none",
+    "sha256": "af3fa4a4766ed28d57a9fa7f1401a636191452e2c1b7c1e08aac2ca477f1b7d5"
+  },
+  {
+    "asset": "android-new-receipt.png",
+    "original": "website-new-receipt.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "source": "Android emulator, sample data, December 2026",
+    "crop": "none",
+    "resize": "none",
+    "sha256": "50820304482cc26ef311464c7d60b76ba001bcb2618d700f08219a986e00f795"
+  },
+  {
+    "asset": "android-linked-delivery.png",
+    "original": "website-linked-delivery.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "source": "Android emulator, sample data, December 2026",
+    "crop": "none",
+    "resize": "none",
+    "sha256": "4ac352a9f724b94a97c66b9b119047afecf9a6705a1e2cd6ab8fa48c5e1594e3"
+  },
+  {
+    "asset": "android-new-delivery.png",
+    "original": "website-new-delivery.png",
+    "size": [
+      1080,
+      1920
+    ],
+    "source": "Android emulator, sample data, December 2026",
+    "crop": "none",
+    "resize": "none",
+    "sha256": "c84bba6a8aa4201486a4591cc41ce3e1013799781f73de362b91cca3d27afe67"
+  },
+  {
+    "asset": "android-stock-take.png",
+    "original": "website-stock-take.png",
+    "size": [
+      1080,
+      2065
+    ],
+    "source": "Android emulator, sample data, December 2026",
+    "crop": "none",
+    "resize": "none",
+    "sha256": "f5b77f38b27d7131420d75625f57e606e1b094b6e2dc1534c6e44941eb189628"
+  },
+  {
+    "asset": "android-warranty-list.png",
+    "original": "website-warranty-list.png",
+    "size": [
+      1080,
+      2280
+    ],
+    "source": "Android emulator, sample data, December 2026",
+    "crop": "none",
+    "resize": "none",
+    "sha256": "0532604d809ccd86154091e3b3475d7ef9699f9c91de807b74fcce11044c4db6"
+  },
+  {
+    "asset": "android-warranty-ocr.png",
+    "original": "website-warranty-ocr.png",
+    "size": [
+      1080,
+      2280
+    ],
+    "source": "Android emulator, sample data, December 2026",
+    "crop": "none",
+    "resize": "none",
+    "sha256": "fba044c1041247739ad5b0566a73c4fc7e99ebffd1df3f68bcd67e974cf36541"
+  },
+  {
+    "asset": "android-warranty-new-form.png",
+    "original": "website-warranty-new-form.png",
+    "size": [
+      1080,
+      2280
+    ],
+    "source": "Android emulator, sample data, December 2026",
+    "crop": "none",
+    "resize": "none",
+    "sha256": "f431872f45bc760fd47a952409654c5d9b2211c85248efa3b4fa5318aa73ef0e"
+  },
+  {
+    "asset": "android-warranty-delivery.png",
+    "original": "website-warranty-delivery.png",
+    "size": [
+      1080,
+      2280
+    ],
+    "source": "Android emulator, sample data, December 2026",
+    "crop": "none",
+    "resize": "none",
+    "sha256": "c6612c07c786d4bc0656d3dde370f137318780d99e5e0f8c6bbda165d0d31507"
+  },
+  {
+    "asset": "android-warranty-historical-form.png",
+    "original": "website-warranty-historical-form.png",
+    "size": [
+      1080,
+      2280
+    ],
+    "source": "Android emulator, sample data, December 2026",
+    "crop": "none",
+    "resize": "none",
+    "sha256": "c36c7afceb5ec9c816694e5e0d82709d25d272060a790f3e8cb7005ebdf61bbe"
+  },
+  {
+    "asset": "android-day-agenda.png",
+    "original": "website-day-agenda.png",
+    "size": [
+      1080,
+      2280
+    ],
+    "source": "Android emulator, sample data, December 2026",
+    "crop": "none",
+    "resize": "none",
+    "sha256": "ff7dbef831856b021a8907133efad4d99ff3195012843ab397f2e10e85cb1414"
+  },
+  {
+    "asset": "android-global-search.png",
+    "original": "website-global-search.png",
+    "size": [
+      1080,
+      2065
+    ],
+    "source": "Android emulator, sample data, December 2026",
+    "crop": "none",
+    "resize": "none",
+    "sha256": "84ce2c99a9e416b7843d9fe61c23fd3fd7594a6154e7205b253be759f7c77311"
+  },
+  {
+    "asset": "android-sales.png",
+    "original": "website-sales.png",
+    "size": [
+      1080,
+      2065
+    ],
+    "source": "Android emulator, sample data, December 2026",
+    "crop": "none",
+    "resize": "none",
+    "sha256": "8a14e21374a756b9ea39ef6af9c3aa90aebe186568a760202896bd9f1a603326"
+  },
+  {
+    "asset": "android-more.png",
+    "original": "website-more.png",
+    "size": [
+      1080,
+      2065
+    ],
+    "source": "Android emulator, sample data, December 2026",
+    "crop": "none",
+    "resize": "none",
+    "sha256": "1112021fc3a0b1b624ac6f1814acc65ce7d0fcc2149cd8119efbc19fdb2cde7a"
   }
 ]
